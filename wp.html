@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weighted Product Method</title>
+  <link rel="stylesheet" href="css/css.css">
+</head>
+<body>
+  <h1>Weighted Product (WP)</h1>
+
+  <div class="container">
+    <label>Jumlah Alternatif: <input id="numAlt" type="number" min="2" value="3"></label>
+    <label>Jumlah Kriteria: <input id="numCrit" type="number" min="1" value="3"></label>
+    <button onclick="setAltCrit()">Mulai Input Kriteria</button>
+  </div>
+
+  <div id="step1"></div>
+  <div id="step2"></div>
+  <div id="step3"></div>
+  <div id="result"></div>
+
+  <script src="js/wp.js"></script>
+</body>
+</html>
